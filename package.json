@@ -1,0 +1,15 @@
+{
+  "name": "aloha-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "pnpm -C apps/backend dev & pnpm -C apps/frontend dev",
+    "build": "pnpm -C apps/backend build & pnpm -C apps/frontend build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0"
+}
